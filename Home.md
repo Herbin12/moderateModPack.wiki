@@ -5,7 +5,7 @@
 (For devs)
 _batch:_
 `set num=%random%;
-mkdir %appdata%\.minecraft\mods_backup_%random%`
+mkdir %appdata%\.minecraft\mods_backup_%num%`
 
 ### b: This modpack is only developed to install under the default Minecraft location (C:\Users\yourUsername\AppData\Roaming\.minecraft\)
 
