@@ -34,12 +34,13 @@ Forge;
 
 (the icon may be a furnace)
 
-### If these are correct, select the version and click Play.
+## If these are correct
+Select the version and click Play.
 
-### If these are incorrect
-## Step 1: Go to the Installations tab, near the top
-## Step 2: Create a new installation.
-## Step 3: Name the installation "Forge" (this does not have to be exact, name it whatever you want)
-## Step 4: On the versions drop-down, search for a version named "1.7.10-Forge10.13.4.1614-1.7.10"
-## Step 5: Select that version, save your installation, select it in the version selector on the Play tab
-## Step 6: Click Play to launch HMMP.
+## If these are incorrect
+### Step 1: Go to the Installations tab, near the top
+### Step 2: Create a new installation.
+### Step 3: Name the installation "Forge" (this does not have to be exact, name it whatever you want)
+### Step 4: On the versions drop-down, search for a version named "1.7.10-Forge10.13.4.1614-1.7.10"
+### Step 5: Select that version, save your installation, select it in the version selector on the Play tab
+### Step 6: Click Play to launch HMMP.
