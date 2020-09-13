@@ -26,10 +26,10 @@ Before installing: If you have installed a previous version of HMMP (v1.1 or low
 ## 3 : Checking if everything is good
 
 ### Step 1: Open the Minecraft Launcher. The versions list (which normally says "Latest Version") must say one of these two things:
-<unnamed installation>
+(unnamed installation);
 1.7.10-Forge10.13.4.1614-1.7.10
 
-Forge
+Forge;
 1.7.10-Forge10.13.4.1614-1.7.10
 
 (the icon may be a furnace)
